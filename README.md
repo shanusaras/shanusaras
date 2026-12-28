@@ -4,13 +4,39 @@ I'm a Data Scientist with an academic background in Civil Engineering and Politi
 
 I work at the intersection of data science, machine learning and business problem-solving, exploring how Generative AI and intelligent systems can turn complex challenges into practical solutions.
 
-<!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
-<!--- -- Activity Graph ------------------------------------------------------------------------------------------------------------------------------------ -->
-<!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
+---
 
+### Projects
 
-<br>
-<hr>
+Here you can find some of my projects:
+
+- [Retail Demand Forecasting & Inventory Optimization](YOUR_PROJECT_LINK)
+- [SmartCart – Retail Analytics](YOUR_PROJECT_LINK)
+- [Competitor Pricing & Sentiment Analysis](YOUR_PROJECT_LINK)
+- [Loan Risk Analytics](YOUR_PROJECT_LINK)
+- [TrendTracker – Fashion Analytics](YOUR_PROJECT_LINK)
+
+---
+
+🔭 I'm currently exploring advanced machine learning, Generative AI, LLMs, RAG architectures, AI agents, and ML deployment, while strengthening my expertise in building intelligent, data-driven solutions.
+
+📫 How to reach me: [your-email@example.com](mailto:your-email@example.com)
+
+---
+
+### Outside of work, I enjoy...
+
+- 📚 Exploring new technologies and continuously learning.
+- 🧠 Understanding how things work and solving challenging problems.
+- 🌱 Personal growth and building meaningful things.
+
+---
+
+### Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github)](YOUR_GITHUB_URL)
+
 
 
 ## <img src='https://user-images.githubusercontent.com/74038190/206662607-d9e7591e-bbf9-42f9-9386-29efc927bc16.gif' width="25">𝑺𝒌𝒊𝒍𝒍𝒔 
