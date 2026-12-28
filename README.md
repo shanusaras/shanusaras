@@ -10,7 +10,7 @@ I work at the intersection of data science, machine learning and business proble
 
 Here you can find some of my projects:
 
-- [Retail Demand Forecasting & Inventory Optimization](YOUR_PROJECT_LINK)
+- [Loan Default Prediction - Credit Risk Modeling](https://github.com/shanusaras/Credit-Risk-Scoring-Loan-Default-Detection-Pipeline.git)
 - [SmartCart – Retail Analytics](YOUR_PROJECT_LINK)
 - [Competitor Pricing & Sentiment Analysis](YOUR_PROJECT_LINK)
 - [Loan Risk Analytics](YOUR_PROJECT_LINK)
