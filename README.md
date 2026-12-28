@@ -11,10 +11,11 @@ I work at the intersection of data science, machine learning and business proble
 Here you can find some of my projects:
 
 - [Loan Default Prediction - Credit Risk Modeling](https://github.com/shanusaras/Credit-Risk-Scoring-Loan-Default-Detection-Pipeline.git)
-- [SmartCart – Retail Analytics](YOUR_PROJECT_LINK)
-- [Competitor Pricing & Sentiment Analysis](YOUR_PROJECT_LINK)
-- [Loan Risk Analytics](YOUR_PROJECT_LINK)
-- [TrendTracker – Fashion Analytics](YOUR_PROJECT_LINK)
+- [SmartCart: Retail Invoice Analytics](https://github.com/shanusaras/Smartcart_Retail_Analytics.git)
+- [Competitor Pricing & Sentiment Analysis](https://github.com/shanusaras/Competitor_Pricing_and_Sentiment_Monitor.git)
+- [TrendTracker – Fashion Sales & Customer Insights](https://github.com/shanusaras/TrendTracker-Fashion_Sales_and_Customers.git)
+- [Hotel Revenue and Operational Efficiency Analysis](https://github.com/shanusaras/Hotel-Revenue-and-Operational-Efficiency-Dashboard.git)
+- [Loan Risk Analytics and Performance Insights](https://github.com/shanusaras/Loan-Risk-Analytics-and-Performance-Insights.git)
 
 ---
 
