@@ -2,7 +2,7 @@
 
 I'm a Data Scientist with an academic background in Civil Engineering and Political Science, and professional experience spanning research, strategic analysis and the FMCG industry.
 
-I'm interested in solving intricate business problems through data, machine learning and Generative AI, and exploring how emerging technologies can translate analytical insights into intelligent, practical solutions.
+I'm interested in solving business problems through data, machine learning and Generative AI, and exploring how emerging technologies can translate analytical insights into intelligent, practical solutions.
 
 
 <!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
