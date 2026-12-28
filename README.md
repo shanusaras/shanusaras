@@ -1,14 +1,8 @@
-![Profile views](https://komarev.com/ghpvc/?username=shanusaras&style=for-the-badge&color=0077B5)
-[![shanusaras stars](https://img.shields.io/github/stars/shanusaras?color=2F4F4F&style=for-the-badge&logo=https://github.com/shanusaras/repo/raw/main/path/to/your/image.png)](https://github.com/shanusaras?tab=repositories&sort=stargazers)
-![Followers](https://img.shields.io/github/followers/shanusaras?style=for-the-badge&color=0077B5 )
-
 ## Hey, I’m Saraswathi 👋
 
-📊 Data Scientist | SQL, Python, Power BI, Tableau
+I'm a Data Scientist with an academic background in Civil Engineering and Political Science, and professional experience spanning research, strategic analysis and the FMCG industry.
 
-I build end-to-end analytics workflows, from wrangling → modeling → dashboards.
-
-Growing into ML & GenAI to make insights scalable and future-ready.
+I'm interested in solving intricate business problems through data, machine learning and Generative AI, and exploring how emerging technologies can translate analytical insights into intelligent, practical solutions.
 
 
 <!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
