@@ -2,8 +2,7 @@
 
 I'm a Data Scientist with an academic background in Civil Engineering and Political Science, and professional experience spanning research, strategic analysis and the FMCG industry.
 
-I work at the intersection of data, machine learning and business problem-solving, with a growing focus on Generative AI and intelligent systems.
-
+I work at the intersection of data science, machine learning and business problem-solving, exploring how Generative AI and intelligent systems can turn complex challenges into practical solutions.
 
 <!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 <!--- -- Activity Graph ------------------------------------------------------------------------------------------------------------------------------------ -->
