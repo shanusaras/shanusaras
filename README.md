@@ -24,24 +24,6 @@ Here you can find some of my projects:
 
 ---
 
-### Outside of work, I enjoy...
-
-✈️ Travelling and exploring new places.
-
-🎬 Watching movies, especially sci-fi and fantasy.
-
-📚 Reading books and discovering new perspectives.
-
----
-
-### Connect with Me
-
-<a href="https://www.linkedin.com/in/saraswathi-rajendran-29b962205" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" height="45" alt="LinkedIn"/>
-</a>
-
----
-
 ## <img src="https://img.icons8.com/fluency/48/code.png" width="25"/> Tech Stack
 
 **Programming & Data**
@@ -94,5 +76,22 @@ Here you can find some of my projects:
 ![Power BI](https://img.shields.io/badge/Power_BI-29364F?style=flat-square&logo=powerbi&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-66577F?style=flat-square&logo=tableau&logoColor=white)
 
+---
+
+### Outside of work, I enjoy...
+
+✈️ Travelling and exploring new places.
+
+🎬 Watching movies, especially sci-fi and fantasy.
+
+📚 Reading books and discovering new perspectives.
 
 ---
+
+### Connect with Me
+
+<a href="https://www.linkedin.com/in/saraswathi-rajendran-29b962205" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" height="45" alt="LinkedIn"/>
+</a>
+
+
