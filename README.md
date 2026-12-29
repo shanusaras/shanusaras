@@ -15,7 +15,6 @@ Here you can find some of my projects:
 - [Competitor Pricing & Sentiment Analysis](https://github.com/shanusaras/Competitor_Pricing_and_Sentiment_Monitor.git)
 - [TrendTracker – Fashion Sales & Customer Insights](https://github.com/shanusaras/TrendTracker-Fashion_Sales_and_Customers.git)
 - [Hotel Revenue and Operational Efficiency Analysis](https://github.com/shanusaras/Hotel-Revenue-and-Operational-Efficiency-Dashboard.git)
-- [Loan Risk Analytics and Performance Insights](https://github.com/shanusaras/Loan-Risk-Analytics-and-Performance-Insights.git)
 
 ---
 
@@ -27,9 +26,11 @@ Here you can find some of my projects:
 
 ### Outside of work, I enjoy...
 
-- 📚 Exploring new technologies and continuously learning.
-- 🧠 Understanding how things work and solving challenging problems.
-- 🌱 Personal growth and building meaningful things.
+✈️ Travelling and exploring new places.
+
+🎬 Watching movies, especially sci-fi and fantasy.
+
+📚 Reading books and discovering new perspectives.
 
 ---
 
