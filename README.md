@@ -53,6 +53,9 @@ Here you can find some of my projects:
 
 **Data Science & Machine Learning**
 
+![Statistics](https://img.shields.io/badge/Statistics-29364F?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-66577F?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-29364F?style=flat-square)
 ![NumPy](https://img.shields.io/badge/NumPy-29364F?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-66577F?style=flat-square&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-29364F?style=flat-square&logo=scikitlearn&logoColor=white)
