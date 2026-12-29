@@ -42,7 +42,7 @@ Here you can find some of my projects:
 
 ---
 
-## <img src="https://img.icons8.com/fluency/48/code.png" width="25"/> Technical Skills
+## <img src="https://img.icons8.com/fluency/48/code.png" width="25"/> Tech Stack
 
 **Programming & Data**
 
