@@ -36,7 +36,9 @@ Here you can find some of my projects:
 
 ### Connect with Me
 
-\<a href="www.linkedin.com/in/saraswathi-rajendran-29b962205" target="\_blank">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg)" width="45" height="45" alt="LinkedIn"/> \</a>
+<a href="https://www.linkedin.com/in/saraswathi-rajendran-29b962205" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" height="45" alt="LinkedIn"/>
+</a>
 
 
 
