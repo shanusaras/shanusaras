@@ -44,21 +44,23 @@ Here you can find some of my projects:
 
 ## <img src="https://img.icons8.com/fluency/48/code.png" width="25"/> Technical Skills
 
+Programming & Data
 
-### Programming & Data
-![Python](https://img.shields.io/badge/Python-29364F?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-66577F?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-29364F?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-66577F?style=flat-square&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/**Python**-29364F?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/**SQL**-66577F?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/**Git**-29364F?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/**GitHub**-66577F?style=flat-square&logo=github&logoColor=white)
 
-### Data Science & Machine Learning
+Data Science & Machine Learning
+
 ![NumPy](https://img.shields.io/badge/NumPy-29364F?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-66577F?style=flat-square&logo=pandas&logoColor=white)
 ![Scikit--learn](https://img.shields.io/badge/Scikit--learn-29364F?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-66577F?style=flat-square&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-29364F?style=flat-square)
 
-### Generative AI & Intelligent Systems
+Generative AI & Intelligent Systems
+
 ![LLMs](https://img.shields.io/badge/LLMs-29364F?style=flat-square)
 ![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-66577F?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-29364F?style=flat-square)
@@ -69,23 +71,25 @@ Here you can find some of my projects:
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-66577F?style=flat-square)
 ![Azure AI Search](https://img.shields.io/badge/Azure%20AI%20Search-29364F?style=flat-square)
 
-### Backend & Application Development
+Backend & Application Development
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-29364F?style=flat-square&logo=fastapi&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-66577F?style=flat-square)
 ![Streamlit](https://img.shields.io/badge/Streamlit-29364F?style=flat-square&logo=streamlit&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-66577F?style=flat-square&logo=docker&logoColor=white)
 
-### Cloud, MLOps & Deployment
+Cloud, MLOps & Deployment
+
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-29364F?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Azure Blob Storage](https://img.shields.io/badge/Azure%20Blob%20Storage-66577F?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Azure Container Apps](https://img.shields.io/badge/Azure%20Container%20Apps-29364F?style=flat-square&logo=microsoftazure&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-66577F?style=flat-square&logo=mlflow&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-29364F?style=flat-square&logo=githubactions&logoColor=white)
-![RAG Evaluation](https://img.shields.io/badge/RAG%20Evaluation-66577F?style=flat-square)
-![Logging & Monitoring](https://img.shields.io/badge/Logging%20%26%20Monitoring-29364F?style=flat-square)
 
-### Business Intelligence & Visualization
+Business Intelligence & Visualization
+
 ![Power BI](https://img.shields.io/badge/Power%20BI-29364F?style=flat-square&logo=powerbi&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-66577F?style=flat-square&logo=tableau&logoColor=white)
+
 
 ---
