@@ -44,56 +44,6 @@ Here you can find some of my projects:
 
 ## <img src="https://img.icons8.com/fluency/48/code.png" width="25"/> Technical Skills
 
-**Programming & Data**
-<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**Data Science & Machine Learning**
-<br/>
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-7952B3?style=flat-square)
-
-**Generative AI & Intelligent Systems**
-<br/>
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square)
-![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7952B3?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-0A9396?style=flat-square)
-![Embeddings](https://img.shields.io/badge/Embeddings-52796F?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI_Agents-6A4C93?style=flat-square)
-![Azure AI Search](https://img.shields.io/badge/Azure_AI_Search-0078D4?style=flat-square)
-
-**Backend & Application Development**
-<br/>
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-555555?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-**Cloud, MLOps & Deployment**
-<br/>
-![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Azure Blob Storage](https://img.shields.io/badge/Azure_Blob_Storage-0078D4?style=flat-square)
-![Azure Container Apps](https://img.shields.io/badge/Azure_Container_Apps-0078D4?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![RAG Evaluation](https://img.shields.io/badge/RAG_Evaluation-52796F?style=flat-square)
-![Monitoring](https://img.shields.io/badge/Logging_&_Monitoring-555555?style=flat-square)
-
-**Business Intelligence & Visualization**
-<br/>
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-
 
 ## 💻 Technical Skills
 
@@ -187,3 +137,5 @@ Here you can find some of my projects:
 ### Business Intelligence & Visualization
 ![Power BI](https://img.shields.io/badge/Power%20BI-29364F?style=flat-square&logo=powerbi&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-66577F?style=flat-square&logo=tableau&logoColor=white)
+
+---
