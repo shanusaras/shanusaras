@@ -18,7 +18,7 @@ Here you can find some of my projects:
 
 ---
 
-🔭 I'm currently working with advanced machine learning, Generative AI, LLMs, RAG architectures, AI agents, and ML deployment, while strengthening my expertise in building intelligent, data-driven solutions.
+🔭 I'm currently working with advanced machine learning, Generative AI, LLMs, RAG architectures, AI agents, and ML deployment, while building intelligent, data-driven solutions. 
 
 📫 How to reach me: Email - shanusaras123@gmail.com
 
